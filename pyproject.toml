@@ -1,0 +1,23 @@
+[project]
+name = "blocksparse-attn3d"
+version = "0.1.0"
+description = "Consumer-GPU exact 3D block-sparse video attention (STA/SSTA/Radial/VSA) with fused 3D-RoPE and QK-RMSNorm prologue"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ixapta Systems" }]
+dependencies = [
+    "numpy>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Ixapta/blocksparse-attn3d"
+Repository = "https://github.com/Ixapta/blocksparse-attn3d"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
